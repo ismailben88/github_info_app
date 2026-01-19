@@ -1,0 +1,272 @@
+:root {
+  /* Fonts */
+  --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+
+  /* Background */
+  --color-bg-main: #0d1117;
+  --color-bg-secondary: #161b22;
+
+  /* Text */
+  --color-text-main: #c9d1d9;
+  --color-text-secondary: #8b949e;
+
+  /* Borders */
+  --color-border: #30363d;
+
+  /* Buttons / Links */
+  --color-primary: #58a6ff;
+  --color-success: #3fb950;
+  --color-danger: #f85149;
+  --color-warning: #fbbf24;
+
+  /* Radius & shadow (facultatif) */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+body {
+  font-family: var(--font-main);
+background-color: #161b22;
+  color: var(--color-text-secondary);
+  color: var(--color-text-main);
+} 
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/*  ! global style */
+a {
+  text-decoration: none;
+  color: var(--color-primary);
+}
+li {
+  list-style: none;
+}
+.container {
+  width: 80%;
+  margin: auto;
+}
+/* ? global end*/
+/* !  header start  */
+.header {
+  display: flex;
+  height: 100px;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .nav {
+  display: flex;
+  gap: 20px;
+}
+.header .nav {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.header h2 {
+  color: var(--color-danger);
+  font-size: 2.3rem;
+}
+/* ? header end */
+/* ! repos start  */
+.repos {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 80px;
+}
+.repos .repo {
+  width: 23%;
+  box-shadow: var(--shadow-sm);
+  margin-top: 30px;
+  text-align: center;
+}
+.repos .repo img {
+  width: 200px;
+  height: 200px;
+  cursor: pointer;
+  border-radius: var(--radius-md);
+} 
+.repos .repo h5>span{
+  color: var(--color-warning); 
+  padding: 0 10px;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.repos .repo h3 {
+  font-size: 2rem;
+  font-weight: 600;
+  height: 60px;
+  color: var(--color-success);
+} 
+.repos .repo h5 {
+    font-size: 1.2rem; 
+    font-weight: 600; 
+    /* margin-top: -20px; */ 
+    
+ color: white;
+} 
+.repos .repo button { 
+  margin-top: 20px;
+    width: 130px; 
+    height: 35px; 
+    background-color:var(--color-bg-main); 
+    border: none;
+    border-radius: var(--radius-sm);
+    color: var(--color-text-main);
+    font-weight: 600; 
+    font-size: 1.1rem; 
+    margin-bottom: 10px;
+} 
+.repo button:hover{
+    opacity: 0.5;
+    cursor: pointer;
+    border: #58a6ff 1px solid;
+} 
+/* ? repos end */ 
+ /*! repoInfo strat  */  
+ .infoRepo{
+   width: 70%; 
+   margin: auto; 
+   margin-top: 80px;
+   display: flex;
+   border-bottom: #c9d1d9  2px solid; 
+   /* justify-content: space-between;  */
+ gap: 40px;
+   /* height: 430px; */
+   align-items: center;
+   
+ }  
+ .infoRepo .img .info {
+  width: 33%;
+ } 
+ .infoRepo .info {
+  text-align: center;
+ } 
+ .info a {
+  color: #58a6ff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: block;
+  margin-top: 20px;
+ }
+ .infoRepo img {
+  width: 250px;
+  height: 250px; 
+  border-radius: var(--radius-md);
+ } 
+ .infoRepo .cloneRebo{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+ } 
+ .infoRepo .cloneRebo input {
+  background-color: var(--color-border);
+  border-radius: var(--radius-md); 
+  color: white;
+  font-size: 0.9rem;
+  padding:0 20px ;
+  height: 35px;
+  width:250px;
+  
+ } 
+ .infoRepo .cloneRebo button {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  color:white;
+  border-radius: var(--radius-sm); 
+  font-weight: 600;
+  font-size: 1.2rem;
+  padding: 10px;
+  border: solid var(--color-bg-main) 2px; 
+  cursor: pointer;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+ }  
+ .infoRepo button:hover {
+  border: #58a6ff 2px solid ;
+  opacity: 0.8;
+ }
+ .infoRepo .info .nodId {
+  color: var(--color-warning); 
+  font-size: 1.6rem;
+  padding: 0 10px; 
+  cursor: pointer;
+  font-weight: 600; 
+  cursor: pointer;
+ }  
+
+ /* ? repoInfoend   */ 
+ /*! user info start */ 
+ .info .folwing {
+  display: flex; 
+  justify-content: space-between; 
+   gap: 30px;
+   margin-top: 20px;  
+   font-size: 1.3rem; 
+   font-weight: 600;  
+}  
+.info h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color:var(--color-success) ;
+} 
+.info h4 {
+  margin: 20px 0;
+} 
+.info h1>span{
+  color: white;
+}
+ /* ? user info end */
+ /* ! search user start  */  
+  .search  {
+  display: flex;
+  justify-content: center; 
+  margin-top: 100px;
+ } 
+ .search  h1 {
+  font-size: 3rem; 
+  color: white; 
+  font-weight: 600;
+ } 
+ .search .search-input {
+  display:flex; 
+  margin-top: 30px;
+  gap: 20px;
+ } 
+ .search input {
+  width: 350px;  
+  height: 35px; 
+  border: none;
+  border-radius: var(--radius-md); 
+  background-color: var(--color-border);
+  color: white;
+  font-size: 1rem; 
+ } 
+ .search input::placeholder {
+  color: white; 
+  font-size: 1rem;
+ }
+
+ .search button  {
+  display:  flex;  
+  justify-content: center;
+  align-items: center; 
+  color: white; 
+  font-size: 1.3rem;  
+  cursor: pointer; 
+  background-color: #0d1117;
+  padding: 10px;
+  height: 35px;
+  width: 150px;  
+  border: none;
+  height: 35px ; 
+  border-radius: var(--radius-md); 
+
+ }
+ /* ? search user end */
